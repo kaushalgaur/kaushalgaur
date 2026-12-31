@@ -1,24 +1,27 @@
-# About Me:
-Forward Deployed Engineer Intern | AI & Data Engineer | Data Analyst
+# Hi, I'm Kaushal
 
-- 🤖 I build LLM agents and data pipelines for real clients
-- 💼 Currently a Forward Deployed Engineer Intern at Kalkinso Software, automating a client's daily research workflow with AI agents
-- 📊 Previously a Data Analyst Intern at AtliQ Technologies ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNWUyZjJjMWYtMWYzYy00OWY4LWE3ZWEtZTEwMjY3NTY4ODE4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=44f5c8c64a0132a98e80))
-- 🎓 B.Tech in CSE (Data Science), AKTU, 2026
+I'm a Forward Deployed Engineer Intern at Kalkinso Software. Right now I'm building AI agents that take over a client's daily research, work they used to do by hand every morning.
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kaushalgaur) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kashgr24@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-1B2F7D)](https://codebasics.io/portfolio/Kaushal-Gaur)
+Before this I was a Data Analyst Intern at AtliQ Technologies (a virtual internship through Codebasics), where I built a Power BI dashboard for an insurance business. You can [try it here](https://app.powerbi.com/view?r=eyJrIjoiNWUyZjJjMWYtMWYzYy00OWY4LWE3ZWEtZTEwMjY3NTY4ODE4IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=44f5c8c64a0132a98e80).
 
-# Featured Projects:
-- **[Global Business Insights 360](https://github.com/kaushalgaur/Global-Business-Insights-360)**: 5-page Power BI solution on 100K+ rows with 40+ DAX measures, covering finance, sales, marketing and supply chain ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiN2QxY2QyMDQtZjdlMy00NjcwLTk0ODUtZDliNTdjMjNkMTFkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=5183cf50a2e3deadbe8d))
-- **[IT Support Cost Optimization](https://github.com/kaushalgaur/IT-Support-Cost-Optimization-Analysis)**: MySQL and Power BI analysis of 50K support tickets, which found that High/Critical tickets cause 62% of escalations
-- **[Brazilian E-Commerce Analysis](https://github.com/kaushalgaur/brazilian-ecommerce-analysis)**: SQL and Python analysis of 100K+ transactions, which found that the top customer segments drive 46% of revenue ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmRlMGZkNzgtMGU2NC00NmI1LTgzY2QtZmViN2E5YTcyZWJmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=c87b8fc406d9cd1ef193))
+I finished my B.Tech in CSE (Data Science) from AKTU in 2026.
 
-# Tech Stack:
-**AI & Automation:** LLM APIs (Claude), AI Agents, MCP / Tool Calling, Prompt Engineering, Web Scraping (Firecrawl, Apify)
+[LinkedIn](https://linkedin.com/in/kaushalgaur) | [Email](mailto:kashgr24@gmail.com) | [Portfolio](https://codebasics.io/portfolio/Kaushal-Gaur)
 
-**BI:** Power BI (DAX, Power Query, Data Modeling), Excel
+## Some things I've built
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**[Global Business Insights 360](https://github.com/kaushalgaur/Global-Business-Insights-360)** ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiN2QxY2QyMDQtZjdlMy00NjcwLTk0ODUtZDliNTdjMjNkMTFkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=5183cf50a2e3deadbe8d))<br>
+A five-page Power BI report for finance, sales, marketing and supply chain teams. It runs on 100K+ rows and more than 40 DAX measures.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**[IT Support Cost Optimization](https://github.com/kaushalgaur/IT-Support-Cost-Optimization-Analysis)** ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiYWUwNTQ3Y2MtN2Q2OC00NzQ3LTg3NzItZjk0YzcwZDI4YmE5IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=f91c9e24109542d96c64))<br>
+I went through 50K support tickets in MySQL and Power BI to see where the money goes. High and critical tickets turned out to cause 62% of escalations.
+
+**[Brazilian E-Commerce Analysis](https://github.com/kaushalgaur/brazilian-ecommerce-analysis)** ([live dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmRlMGZkNzgtMGU2NC00NmI1LTgzY2QtZmViN2E5YTcyZWJmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=c87b8fc406d9cd1ef193))<br>
+SQL and Python on 100K+ transactions. The top customer segments bring in 46% of the revenue.
+
+## What I work with
+
+- **Data:** Python (Pandas, NumPy, Matplotlib, Plotly), MySQL, Excel
+- **Dashboards:** Power BI, DAX, Power Query, Streamlit
+- **AI agents:** Claude API, MCP and tool calling, Firecrawl, Apify
+- **Also:** C++, Git, Anaconda
